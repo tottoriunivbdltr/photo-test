@@ -51,7 +51,7 @@ export async function GET(request: Request) {
     );
   }
 
-  const data = rawData as Record<string, string | null>;
+  const data = rawData as unknown as Record<string, string | null>;
 
   const targetPhoto = data[targetColumn];
   const correctPhoto = data[correctColumn];
